@@ -1,0 +1,27 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Jupyter / IDE files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Local data and model outputs
+dataset/
+saved_models/
+*.pt
+*.pth
+*.ckpt
+
+# OS generated files
+.DS_Store
+Thumbs.db
